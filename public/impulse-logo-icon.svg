@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" fill="none">
+  <defs>
+    <!-- Dark navy background -->
+    <rect id="bg" width="100" height="100" rx="22" fill="#0A0F1E"/>
+
+    <!-- Green gradient for the bolt -->
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86EFAC"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+
+    <!-- Subtle glow filter -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100" height="100" rx="22" fill="#0A0F1E"/>
+
+  <!-- Subtle green ring -->
+  <circle cx="50" cy="50" r="36" stroke="#22C55E" stroke-width="1.5" stroke-opacity="0.25" fill="none"/>
+
+  <!-- Lightning bolt (pulse/impulse symbol) -->
+  <path
+    d="M 56 18 L 36 52 L 48 52 L 44 82 L 64 48 L 52 48 Z"
+    fill="url(#greenGrad)"
+    filter="url(#glow)"
+  />
+</svg>
